@@ -1,3 +1,5 @@
+> Moved dotfiles to live in [workbench](https://github.com/melanieseltzer/workbench) along with my AI tooling.
+
 # Melanie Seltzer's dotfiles
 
 Set up a new Mac fast, in roughly this order:
